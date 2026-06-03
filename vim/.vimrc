@@ -366,6 +366,8 @@ if has('nvim')
 
     command! CodeActions :FzfLua lsp_code_actions
     nnoremap <leader>ca :FzfLua lsp_code_actions<CR>
+
+    nnoremap <c-n> :FzfLua buffers fzf_opts.--layout=reverse-list<CR>
 else
     nnoremap <leader>: :History:<CR>
 endif
