@@ -17,6 +17,11 @@
 		margin-right: 11px;
 	}
 
+	/* make sure tab is wide enough when nested tab has no twisty */
+	:root.sidebar tab-item-substance {
+		min-width: 45px;
+	}
+
 	/* Move the new tab button to center when collapsed */
 	:root.sidebar .newtab-button {
 		max-width: 40px;
