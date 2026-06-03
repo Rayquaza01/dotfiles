@@ -192,12 +192,12 @@ else
 endif
 
 if has('gui')
-    set guifont=DejaVu\ Sans\ Mono\ 14
+    set guifont=CodeNewRoman\ Nerd\ Font\ 14
     set guioptions=
 endif
 
 if exists('g:neovide')
-    set guifont=DejaVu\ Sans\ Mono:h14
+    set guifont=CodeNewRoman\ Nerd\ Font:h14
 endif
 
 set mouse=a
