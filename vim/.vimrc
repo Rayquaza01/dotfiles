@@ -53,7 +53,7 @@ Plug 'vimwiki/vimwiki'
 Plug 'google/vim-searchindex'
 
 if has('nvim')
-    Plug 'nvim-treesitter/nvim-treesitter', {'do': ':TSUpdate'}
+    " Plug 'nvim-treesitter/nvim-treesitter', {'do': ':TSUpdate'}
 
     " Plug 'nvim-tree/nvim-tree.lua'
 
