@@ -1,3 +1,11 @@
+/* make tab groups take up entire width */
+tab-item[type="group"] {
+	.ui, .caption {
+		min-width: 100%;
+	}
+}
+
+
 @media screen and (max-width: 50px) {
 	:root.left tab-item-substance {
 		margin-left: 0;
@@ -26,6 +34,18 @@
 	:root.sidebar .newtab-button {
 		max-width: 40px;
 		margin-left: 4px;
+	}
+
+	/* Hide label and center first letter when collapsed */
+	tab-item[type="group"] {
+		tab-label {
+			color: transparent;
+			padding-left: 8px;
+		}
+
+		tab-label::first-letter {
+			color: var(--tab-text);
+		}
 	}
 }
 
