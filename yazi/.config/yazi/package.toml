@@ -1,19 +1,19 @@
 [[plugin.deps]]
 use = "yazi-rs/plugins:git"
-rev = "598cdb6"
-hash = "88e56a64b7ce7c4314427452343fef17"
+rev = "67cefda"
+hash = "347cc6b190eb0c2fd60513cc7ae37412"
 
 [[plugin.deps]]
 use = "Rolv-Apneseth/starship"
-rev = "a837101"
-hash = "635b0feb9215772d22020eb0abf0bb34"
+rev = "db3526e"
+hash = "31bd1e023226858a6dbb683b54eff1ba"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:smart-filter"
-rev = "598cdb6"
-hash = "c887903a63a2ff520081b6d90a4b3392"
+rev = "67cefda"
+hash = "d6f7351ea25a43c9b5f4315fa1e23935"
 
 [[flavor.deps]]
 use = "yazi-rs/flavors:catppuccin-macchiato"
-rev = "0f9204b"
-hash = "67f2240fd9c98f21714527a24cd672f8"
+rev = "4c8d706"
+hash = "24f465f7b5df0a91b8e7190d926f2bc2"
