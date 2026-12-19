@@ -1,8 +1,8 @@
 function ls --wraps='eza --icons' --description 'alias ls=eza --icons'
     if command -q eza
-        eza --icons $argv
+        eza --icons=always $argv
     else if command -q exa
-        exa --icons $argv
+        exa --icons=always $argv
     else
         command ls --color="auto" $argv
     end
